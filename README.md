@@ -1,63 +1,122 @@
-<meta name="google-site-verification" content="1DYF1Mb3oEPP3Nhxre_ybWelsz8I3efVqxdECrK5vxk" />
-<h1 align="center">Hi, I'm Umair Kaleem 👋</h1>
-<meta name="google-site-verification" content="1DYF1Mb3oEPP3Nhxre_ybWelsz8I3efVqxdECrK5vxk" />
-<p align="center">
-  Data Analyst | ML Enthusiast | BSAI Student
-</p>
----
+# 🐍 Python Learning Journey — Towards AI
 
-## 👨‍💻 About Me
+A structured, day-by-day Python learning repository covering everything from the basics to AI algorithms — built as part of my journey towards becoming an AI/ML engineer.
 
-- 🎓 Currently a student, building real-world projects across multiple languages
-- 📊 Data Analyst with experience in data cleaning, preprocessing, and web scraping
-- 🐍 Skilled in **Python** (Pandas, NumPy), **SQL**, **Excel**, and data visualization using **Matplotlib** and **Seaborn**
-- 💡 Strong ability to turn raw data into actionable insights
-- 🔭 Working on web apps, games, and machine learning projects
-- 📫 Reach me at the links below
-
----
-
-## 🛠️ Skills & Tools
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![AI](https://img.shields.io/badge/AI%20%26%20Algorithms-blueviolet?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 
 ---
 
-## 📂 Featured Projects
+## 📖 About
 
-| # | Project | Description | Tech |
-|---|---------|-------------|------|
-| 🤖 | [Instagram Impressions Model](https://github.com/umairkaleem/instagram_impressions_model) | ML model to predict Instagram post impressions | Python |
-| 🎮 | [Fighter Jet Shooting Game](https://github.com/umairkaleem/fighterJetShootingGame) | 2D shooting game with fighter jets | C++ |
-| 🛒 | [E-Commerce Webpage for Small Stores](https://github.com/umairkaleem/E-commerce-webpage-for-small-stores) | A simple e-commerce front-end for small businesses | CSS |
+This repository documents my hands-on Python learning path — starting from absolute basics and progressing into Object-Oriented Programming, data structures, file handling, libraries, and classic AI search algorithms. Each folder represents a topic or day of practice.
 
 ---
 
-## 🔗 Connect With Me
+## 📂 Repository Structure
 
-<p>
-  <a href="https://github.com/umairkaleem">
-    <img src="https://img.shields.io/badge/GitHub-umairkaleem-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/umair-kaleem-918386326/">
-    <img src="https://img.shields.io/badge/LinkedIn-Umair%20Kaleem-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+| Folder | Topics Covered |
+|---|---|
+| `Day_0Introduction` | First Python program, print statements, variables |
+| `DAY_1` | Data types, input/output, basic operations |
+| `DAY_2` | Functions, lists, tuples, indexing, sum operations |
+| `day_3` | Strings, conditionals |
+| `day_4` | Loops, if/else, patterns, factorial, prime numbers |
+| `day_5_functions` | Functions with arguments, recursion, lists in functions, temperature conversion |
+| `day_6_files` | File handling — read, write, and manage `.txt` files |
+| `OOP` | Classes, constructors, inheritance — Object-Oriented Programming |
+| `libraries_modules` | NumPy arrays, importing modules, lab tasks |
+| `Algorithims` | Kruskal's & Prim's graph algorithms |
+| `A_star_search` | A* pathfinding algorithm with lab task |
+| `water_jug_problem` | Classic AI problem solved using BFS and DFS |
+| `Tic-Tac-Toe-game` | Minimax algorithm & Alpha-Beta pruning — AI game agent |
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=umairkaleem&color=blueviolet&style=flat-square" alt="Profile Views"/>
-</p>
+## 🤖 AI & Algorithm Highlights
+
+### 🔍 A* Search Algorithm
+Implementation of the A* pathfinding algorithm — one of the most widely used algorithms in AI for finding the shortest path efficiently.
+
+### 💧 Water Jug Problem
+Classic constraint-satisfaction problem solved using both **BFS** (Breadth-First Search) and **DFS** (Depth-First Search).
+
+### 🎮 Tic-Tac-Toe — AI Agent
+A fully functional Tic-Tac-Toe game with an unbeatable AI opponent powered by:
+- **Minimax Algorithm** — explores all possible moves
+- **Alpha-Beta Pruning** — optimized version that cuts unnecessary branches
+
+### 🌲 Graph Algorithms
+- **Kruskal's Algorithm** — Minimum Spanning Tree using greedy approach
+- **Prim's Algorithm** — Another MST approach starting from a vertex
+
+---
+
+## 🛠️ Concepts Practiced
+
+```
+✅ Variables, Data Types & Operators
+✅ Conditional Statements (if / elif / else)
+✅ Loops (for, while)
+✅ Functions & Recursion
+✅ Lists, Tuples & Indexing
+✅ File Handling (read/write)
+✅ Object-Oriented Programming (Classes, Constructors, Inheritance)
+✅ NumPy Arrays
+✅ Search Algorithms (BFS, DFS, A*)
+✅ Game AI (Minimax, Alpha-Beta Pruning)
+✅ Graph Algorithms (Kruskal's, Prim's)
+```
+
+---
+
+## 🚀 How to Run Any Script
+
+### Prerequisites
+- Python 3.x installed → [Download Python](https://www.python.org/downloads/)
+- For NumPy scripts: `pip install numpy`
+
+### Run a script
+```bash
+# Clone the repository
+git clone https://github.com/umairkaleem/Python_learning.git
+
+# Navigate to any folder
+cd Python_learning/Tic-Tac-Toe-game
+
+# Run a script
+python minimax.py
+```
+
+---
+
+## 📈 Learning Roadmap
+
+```
+Python Basics ──► OOP ──► File Handling ──► Libraries (NumPy)
+                                                    │
+                                                    ▼
+                              AI Algorithms (BFS, DFS, A*, Minimax)
+                                                    │
+                                                    ▼
+                                  Machine Learning (next step 🚀)
+```
+
+---
+
+## 👨‍💻 Author
+
+**Umair Kaleem**  
+BSAI Student | Sir Syed CASE Institute of Technology  
+[GitHub](https://github.com/umairkaleem) · [LinkedIn](https://www.linkedin.com/in/umair-kaleem-918386326)
+
+---
+
+## 📄 License
+
+Open source — free to use for learning and reference.
+
+---
+
+> ⭐ If this repo helped you learn something, give it a star!
