@@ -1,51 +1,122 @@
-<h1 align="center">Hi 👋, I'm Umair Kaleem</h1>
-<h3 align="center">🚀 AI Enthusiast | Python Developer | Data Scientist in Training</h3>
+# 🐍 Python Learning Journey — Towards AI
 
-<p align="center">
-I am building my path in Artificial Intelligence, moving from core programming to data-driven insights and intelligent systems.
-</p>
+A structured, day-by-day Python learning repository covering everything from the basics to AI algorithms — built as part of my journey towards becoming an AI/ML engineer.
 
----
-
-## 👨‍💻 About My Python Journey
-
-- 🔭 I’m currently working on **Web Scraping & Data Analysis Projects**
-- 🌱 I’m currently learning **Machine Learning & Deep Learning Architectures**
-- 💬 Ask me about **Python, BeautifulSoup, Pandas, and Scikit-Learn**
-- ⚡ Fun fact: **I love solving real-world problems with code**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/AI%20%26%20Algorithms-blueviolet?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
 
 ---
 
-## 🚀 Tech Stack
+## 📖 About
 
-### 🐍 Languages & Core
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Assembly](https://img.shields.io/badge/8086_Assembly-000000?style=for-the-badge&logo=assembly&logoColor=white)
-
-### 📊 Data Science & AI Libraries
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![BeautifulSoup](https://img.shields.io/badge/Web_Scraping-BeautifulSoup-green?style=for-the-badge)
+This repository documents my hands-on Python learning path — starting from absolute basics and progressing into Object-Oriented Programming, data structures, file handling, libraries, and classic AI search algorithms. Each folder represents a topic or day of practice.
 
 ---
 
-## 📊 Project Highlights
+## 📂 Repository Structure
 
-- 🕷️ **Web Scraping:** Automated data collection using BeautifulSoup (e.g., e-commerce menu scraping).
-- 📈 **ML Modeling:** Implementation of regression and classification models on real-world datasets.
-- 📂 **Data Cleaning:** Transforming messy, uncleaned data into structured insights using Pandas.
-
-
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="https://github.com/umairkaleem" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"></a>
-<a href="https://www.linkedin.com/in/umair-kaleem-918386326/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://www.freelancer.com/u/Umair0006" target="_blank"><img src="https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white"></a>
-</p>
+| Folder | Topics Covered |
+|---|---|
+| `Day_0Introduction` | First Python program, print statements, variables |
+| `DAY_1` | Data types, input/output, basic operations |
+| `DAY_2` | Functions, lists, tuples, indexing, sum operations |
+| `day_3` | Strings, conditionals |
+| `day_4` | Loops, if/else, patterns, factorial, prime numbers |
+| `day_5_functions` | Functions with arguments, recursion, lists in functions, temperature conversion |
+| `day_6_files` | File handling — read, write, and manage `.txt` files |
+| `OOP` | Classes, constructors, inheritance — Object-Oriented Programming |
+| `libraries_modules` | NumPy arrays, importing modules, lab tasks |
+| `Algorithims` | Kruskal's & Prim's graph algorithms |
+| `A_star_search` | A* pathfinding algorithm with lab task |
+| `water_jug_problem` | Classic AI problem solved using BFS and DFS |
+| `Tic-Tac-Toe-game` | Minimax algorithm & Alpha-Beta pruning — AI game agent |
 
 ---
 
-⭐ From [umairkaleem](https://github.com/umairkaleem)
+## 🤖 AI & Algorithm Highlights
+
+### 🔍 A* Search Algorithm
+Implementation of the A* pathfinding algorithm — one of the most widely used algorithms in AI for finding the shortest path efficiently.
+
+### 💧 Water Jug Problem
+Classic constraint-satisfaction problem solved using both **BFS** (Breadth-First Search) and **DFS** (Depth-First Search).
+
+### 🎮 Tic-Tac-Toe — AI Agent
+A fully functional Tic-Tac-Toe game with an unbeatable AI opponent powered by:
+- **Minimax Algorithm** — explores all possible moves
+- **Alpha-Beta Pruning** — optimized version that cuts unnecessary branches
+
+### 🌲 Graph Algorithms
+- **Kruskal's Algorithm** — Minimum Spanning Tree using greedy approach
+- **Prim's Algorithm** — Another MST approach starting from a vertex
+
+---
+
+## 🛠️ Concepts Practiced
+
+```
+✅ Variables, Data Types & Operators
+✅ Conditional Statements (if / elif / else)
+✅ Loops (for, while)
+✅ Functions & Recursion
+✅ Lists, Tuples & Indexing
+✅ File Handling (read/write)
+✅ Object-Oriented Programming (Classes, Constructors, Inheritance)
+✅ NumPy Arrays
+✅ Search Algorithms (BFS, DFS, A*)
+✅ Game AI (Minimax, Alpha-Beta Pruning)
+✅ Graph Algorithms (Kruskal's, Prim's)
+```
+
+---
+
+## 🚀 How to Run Any Script
+
+### Prerequisites
+- Python 3.x installed → [Download Python](https://www.python.org/downloads/)
+- For NumPy scripts: `pip install numpy`
+
+### Run a script
+```bash
+# Clone the repository
+git clone https://github.com/umairkaleem/Python_learning.git
+
+# Navigate to any folder
+cd Python_learning/Tic-Tac-Toe-game
+
+# Run a script
+python minimax.py
+```
+
+---
+
+## 📈 Learning Roadmap
+
+```
+Python Basics ──► OOP ──► File Handling ──► Libraries (NumPy)
+                                                    │
+                                                    ▼
+                              AI Algorithms (BFS, DFS, A*, Minimax)
+                                                    │
+                                                    ▼
+                                  Machine Learning (next step 🚀)
+```
+
+---
+
+## 👨‍💻 Author
+
+**Umair Kaleem**  
+BSAI Student | Sir Syed CASE Institute of Technology  
+[GitHub](https://github.com/umairkaleem) · [LinkedIn](https://www.linkedin.com/in/umair-kaleem-918386326)
+
+---
+
+## 📄 License
+
+Open source — free to use for learning and reference.
+
+---
+
+> ⭐ If this repo helped you learn something, give it a star!
